@@ -1,0 +1,2 @@
+Collision check (toleransi 3 cm), 208 frame disampel
+OK — tidak ada penetrasi di atas toleransi.
